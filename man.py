@@ -1,1 +1,1 @@
-print("Hello, Git!")
+print("Git Pull implemented successfully")
